@@ -47,6 +47,8 @@ nova sem justificativa (ver abaixo)
 | `Microsoft.NET.Test.Sdk` | Executor de testes exigido por qualquer projeto xUnit (`dotnet test`). |
 | `Microsoft.AspNetCore.Mvc.Testing` | `WebApplicationFactory` para testes de integração de caminho feliz por endpoint (exigidos pela constituição) sem publicar a aplicação. |
 | `Testcontainers.PostgreSql` | Sobe PostgreSQL real nos testes de integração. Alternativa (provider InMemory do EF Core) foi rejeitada: não valida constraint única caso-sensível nem SQL de incremento atômico, ambos requisitos centrais (FR-004, FR-006, FR-009). |
+| `Microsoft.EntityFrameworkCore.Design` | Companheiro da ferramenta `dotnet-ef`: exigida para criar/aplicar migrações (`InitialCreate`). Sem uso em runtime. |
+| `ILinkStore` (abstração, sem pacote) | Separa o `LinkService` do EF Core, permitindo testes unitários rápidos com fake (constituição III) mantendo o EF encapsulado em Infrastructure. |
 
 ## Constitution Check
 
