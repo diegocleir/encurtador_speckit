@@ -1,0 +1,27 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+packages/
+
+# Test results e cobertura
+TestResults/
+coverage/
+*.coverage
+
+# IDEs
+.vscode/
+.idea/
+
+# Universal
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.log
+
+# Segredos locais
+appsettings.*.Local.json
+.env
+.env.*
